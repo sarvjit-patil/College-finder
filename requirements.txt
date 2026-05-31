@@ -4,3 +4,4 @@ pymupdf
 plotly
 openpyxl
 reportlab
+matplotlib
