@@ -7,7 +7,7 @@ Exposed API:
 """
 
 import re
-import fitz
+import pymupdf as fitz
 import pandas as pd
 
 # ── Category Code Pattern ──────────────────────────────────────────────────────
