@@ -1,0 +1,6 @@
+streamlit
+pandas
+pymupdf
+plotly
+openpyxl
+reportlab

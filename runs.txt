@@ -1,0 +1,94 @@
+===============================================================
+  CAP Round College Finder — How to Run the App
+===============================================================
+
+STEP 1 — Open Terminal (PowerShell or Command Prompt)
+------------------------------------------------------
+Press  Win + X  and select "Terminal" or "PowerShell"
+(or open it from inside VS Code with  Ctrl + ` )
+
+
+STEP 2 — Navigate to the Project Folder
+-----------------------------------------
+Run this command:
+
+    cd "D:\Project\CollegeListAnalyzer"
+
+
+STEP 3 — Install Dependencies (First Time Only)
+-------------------------------------------------
+Run this command once to install all required packages:
+
+    pip install -r requirements.txt
+
+
+STEP 4 — Start the App
+------------------------
+Run this command:
+
+    streamlit run app.py
+
+You will see output like:
+
+    Local URL:   http://localhost:8501
+    Network URL: http://10.x.x.x:8501
+
+
+STEP 5 — Open in Browser
+--------------------------
+Streamlit will automatically open your browser.
+If it does not open, manually go to:
+
+    http://localhost:8501
+
+
+===============================================================
+  How to Use the App
+===============================================================
+
+1. Upload your CAP Round PDF  (or click "Use Demo PDF")
+
+2. The app will auto-scan and list all available courses.
+
+3. Search for a course (e.g. "Electrical") and click Analyze.
+
+4. Explore the Dashboard:
+     - College List  → Filter by district, type, cutoff
+     - Charts        → Visual bar, pie & distribution charts
+     - My Chances    → Enter your % to see Dream/Target/Safe
+     - Downloads     → Export CSV, Excel or PDF reports
+
+
+STEP 6 — Stop the App
+-----------------------
+Press  Ctrl + C  in the terminal to stop the server.
+
+
+===============================================================
+  Files in This Project
+===============================================================
+
+  app.py           → Main Streamlit web application
+  cap_parser.py    → PDF parsing backend library
+  extract_data.py  → Standalone script (legacy, optional)
+  requirements.txt → Python package dependencies
+  input.pdf        → Demo CAP Round PDF (for testing)
+
+
+===============================================================
+  Troubleshooting
+===============================================================
+
+Problem : 'streamlit' is not recognized
+Solution: Run  pip install streamlit  then try again.
+
+Problem : ModuleNotFoundError: No module named 'fitz'
+Solution: Run  pip install pymupdf
+
+Problem : Port 8501 already in use
+Solution: Run  streamlit run app.py --server.port 8502
+
+Problem : App shows no colleges for a course
+Solution: Make sure your PDF is a valid CAP Round cutoff list.
+
+===============================================================
